@@ -30,7 +30,7 @@ GiftStore is a simple mobile product catalog application developed with Flutter.
 
 ### Product Details
 
-![GiftStore Product Details](screenshots/Product Card.png)
+![GiftStore Product Details](screenshots/Product-Card.png)
 
 ### Shopping Cart
 
